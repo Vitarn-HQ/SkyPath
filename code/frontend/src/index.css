@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-900 via-orange-900 to-slate-900 min-h-screen text-white;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass-100 backdrop-blur-xl border border-glass-200 rounded-2xl shadow-2xl;
+  }
+  
+  .glass-button {
+    @apply bg-gradient-to-r from-aero-orange to-aero-amber hover:from-aero-amber hover:to-aero-yellow text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 shadow-lg;
+  }
+  
+  .glass-input {
+    @apply bg-glass-100 backdrop-blur-xl border border-glass-200 rounded-xl px-4 py-3 text-white placeholder-gray-400 focus:outline-none focus:border-aero-orange focus:ring-2 focus:ring-aero-orange/30 transition-all;
+  }
+}
